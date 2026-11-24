@@ -1,0 +1,181 @@
+[
+  {
+    "origen": {
+      "productor": "Agencia Estatal de Meteorología - AEMET. Gobierno de España",
+      "web": "http://www.aemet.es",
+      "language": "es",
+      "copyright": "© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma.",
+      "notaLegal": "http://www.aemet.es/es/nota_legal"
+    },
+    "elaborado": "2026-11-24T08:51:20",
+    "nombre": "Raco de l'Albir",
+    "localidad": 3011,
+    "prediccion": {
+      "dia": [
+        {
+          "estadoCielo": {
+            "value": "",
+            "f1": 100,
+            "descripcion1": "despejado",
+            "f2": 100,
+            "descripcion2": "despejado"
+          },
+          "viento": {
+            "value": "",
+            "f1": 210,
+            "descripcion1": "flojo",
+            "f2": 220,
+            "descripcion2": "moderado"
+          },
+          "oleaje": {
+            "value": "",
+            "f1": 310,
+            "descripcion1": "débil",
+            "f2": 310,
+            "descripcion2": "débil"
+          },
+          "tMaxima": {
+            "value": "",
+            "valor1": 21
+          },
+          "sTermica": {
+            "value": "",
+            "valor1": 450,
+            "descripcion1": "suave"
+          },
+          "tAgua": {
+            "value": "",
+            "valor1": 20
+          },
+          "uvMax": {
+            "value": "",
+            "valor1": 2
+          },
+          "fecha": 20261124,
+          "tmaxima": {
+            "value": "",
+            "valor1": 21
+          },
+          "stermica": {
+            "value": "",
+            "valor1": 450,
+            "descripcion1": "suave"
+          },
+          "tagua": {
+            "value": "",
+            "valor1": 20
+          }
+        },
+        {
+          "estadoCielo": {
+            "value": "",
+            "f1": 120,
+            "descripcion1": "muy nuboso",
+            "f2": 110,
+            "descripcion2": "nuboso"
+          },
+          "viento": {
+            "value": "",
+            "f1": 220,
+            "descripcion1": "moderado",
+            "f2": 220,
+            "descripcion2": "moderado"
+          },
+          "oleaje": {
+            "value": "",
+            "f1": 310,
+            "descripcion1": "débil",
+            "f2": 310,
+            "descripcion2": "débil"
+          },
+          "tMaxima": {
+            "value": "",
+            "valor1": 20
+          },
+          "sTermica": {
+            "value": "",
+            "valor1": 440,
+            "descripcion1": "fresco"
+          },
+          "tAgua": {
+            "value": "",
+            "valor1": 18
+          },
+          "uvMax": {
+            "value": "",
+            "valor1": 2
+          },
+          "fecha": 20261125,
+          "tmaxima": {
+            "value": "",
+            "valor1": 20
+          },
+          "stermica": {
+            "value": "",
+            "valor1": 440,
+            "descripcion1": "fresco"
+          },
+          "tagua": {
+            "value": "",
+            "valor1": 18
+          }
+        },
+        {
+          "estadoCielo": {
+            "value": "",
+            "f1": 100,
+            "descripcion1": "despejado",
+            "f2": 100,
+            "descripcion2": "despejado"
+          },
+          "viento": {
+            "value": "",
+            "f1": 210,
+            "descripcion1": "flojo",
+            "f2": 210,
+            "descripcion2": "flojo"
+          },
+          "oleaje": {
+            "value": "",
+            "f1": 310,
+            "descripcion1": "débil",
+            "f2": 310,
+            "descripcion2": "débil"
+          },
+          "tMaxima": {
+            "value": "",
+            "valor1": 18
+          },
+          "sTermica": {
+            "value": "",
+            "valor1": 450,
+            "descripcion1": "suave"
+          },
+          "tAgua": {
+            "value": "",
+            "valor1": 20
+          },
+          "uvMax": {
+            "value": "",
+            "valor1": 1
+          },
+          "fecha": 20261126,
+          "tmaxima": {
+            "value": "",
+            "valor1": 18
+          },
+          "stermica": {
+            "value": "",
+            "valor1": 450,
+            "descripcion1": "suave"
+          },
+          "tagua": {
+            "value": "",
+            "valor1": 20
+          }
+        }
+      ]
+    },
+    "id": 301101
+  }
+]

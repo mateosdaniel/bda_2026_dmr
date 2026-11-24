@@ -16,6 +16,8 @@ logging.basicConfig(
     datefmt="%Y-%m-%d %H:%M:%S",
 )
 
+s3_manager.crear_bucket()
+logging.info("Bucket S3 creado correctamente.")
 
 url_csv = "https://vgonzalez165.github.io/apuntes_bda/practicas/ut03/data/playas.csv"
 
@@ -65,13 +67,24 @@ logging.info("Catálogo AEMET leído correctamente.")
 # -------------------------
 # SUBIDA DEL CSV A S3
 
+# Subida del catálogo MITECO
+s3_manager.subir_archivo_s3(
+    "./data/playas.csv",
+    "bronce/catalogos/miteco_playas/v1/playas.csv",
+    "MITECO_OpenData"
+)
+
+logging.info("Catálogo MITECO subido a S3 correctamente.")
+
+
+# Subida del catálogo AEMET
 s3_manager.subir_archivo_s3(
     "./data/playas_codigos.csv",
     "bronce/catalogos/aemet_codigos/v1/playas_codigos.csv",
     "AEMET_Catalogo"
 )
 
-logging.info("Catálogo MITECO subido a S3 correctamente.")
+logging.info("Catálogo AEMET subido a S3 correctamente.")
 
 
 # -------------------------

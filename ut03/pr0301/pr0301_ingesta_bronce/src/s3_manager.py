@@ -8,6 +8,10 @@ from src.config import bucket_name
 
 s3_client = boto3.client("s3")
 
+def crear_bucket():
+    s3_client.create_bucket(
+        Bucket=bucket_name
+    )
 
 def subir_archivo_s3(ruta_archivo, nombre_archivo, source):
     """Sube un fichero local a Amazon S3."""
